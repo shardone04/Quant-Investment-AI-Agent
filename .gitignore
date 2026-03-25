@@ -1,0 +1,50 @@
+# ============================================================
+#  Quant AI Agent — .gitignore
+# ============================================================
+
+# ─── 환경 변수 / API 키 (절대 커밋 금지) ──────────────────
+.env
+.env.*
+# .env.example 은 플레이스홀더만 있으므로 허용
+!.env.example
+# env.template 에 실제 API 키가 포함되어 있으므로 제외
+env.template
+
+# ─── Python 캐시 ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# ─── 데이터 / 로그 / 결과물 ───────────────────────────────
+data/raw/
+data/processed/
+data/versioned/
+logs/
+results/
+reports/
+
+# ─── 백업 파일 ────────────────────────────────────────────
+*.bak
+*.bak_*
+*.save
+
+# ─── Docker ───────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── IDE / OS ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── 임시 / 테스트 캐시 ───────────────────────────────────
+*.tmp
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
